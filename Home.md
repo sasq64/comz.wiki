@@ -3,14 +3,15 @@
 ### Server
 
 A server can handle multiple sessions. A session is identified using a magic
-hash. Uses can connect to a session using this hash. Uses can list other
+hash. Users can connect to a session using this hash. Users can list other
 users in the session, and send messages to these users.
 
 ### Client
 
-* Run daemon in background in shell
+* Run client daemon in background in shell
 * Look for `.someMagicFile` when ever a new directory is entered
 * If found, use credentials inside to connect to shared session.
+* User name is taken from git repo if available, otherwise system user name.
 * Show number of incoming messages as a number in your prompt.
 * Show number of active users in the prompt
 * When pressing enter on empty line, read the next incoming message.
